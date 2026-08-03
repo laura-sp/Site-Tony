@@ -1,0 +1,235 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Yuyu&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Caveat:wght@400..700&family=Changa+One:ital@0;1&family=Yuyu&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Caveat:wght@400..700&family=Changa+One:ital@0;1&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=Yuyu&display=swap');
+
+body{
+    margin: 0px;
+    padding: 90px;
+    font-family:"Geist Mono", monospace;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            rgba(255,255,255,0) 0px,
+            rgba(255,255,255,0) 38px,
+            rgba(140,190,255,0.15) 39px,
+            rgba(140,190,255,0.15) 40px
+        ),
+    linear-gradient(to bottom, #f0faff, #eaf6fc);
+     background-attachment: fixed;
+}
+
+.footer{
+    background-color:#d3e7f1;
+    text-align:center;
+    font-size: 10px;
+    width:100%;
+    border-bottom:300px solid #d3e7f1;
+    position:fixed;
+    top:0;
+    left:0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    width: 200px;
+    height: auto;
+}
+
+header{
+    width:100%;
+    background:#e6f6fe;
+    border-bottom:3px solid #d3e7f1;
+    position:fixed;
+    top:0;
+    left:0;
+
+}
+
+nav{
+    display: flex;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;      /* tamanho da letra */
+    font-weight: 10px;      /* deixa mais grossa */
+}
+
+h1{
+    margin: 200px;
+    font-family:"Caveat", cursive;
+    font-size: 150px;      /* tamanho da letra */
+    color: #f0dd31;        
+    text-align: center;    /*centraliza*/
+    margin-top: 200px;
+    
+}
+
+p{
+    margin:16px;
+}
+
+h2{
+    margin-top: 10px;
+    margin: 200px;
+    font-family:"Geist Mono", monospace;
+    font-size: 20px;       
+    color: #9593a1;        
+    text-align: center;    
+    margin-bottom: 80px;
+}
+
+.navbar {
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height: 70px;
+    padding:0px 40px;
+
+}
+
+.menu{
+    display:flex;
+    gap:45px;
+    list-style:none;
+
+}
+
+.menu a{
+
+    text-decoration:none;
+    color:#9593a1;
+    font-size:18px;
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    color:#000000;
+
+}
+
+.botao{
+    display: inline-block;
+    background-color:#f0dd31;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 80px;
+    transition: 0.3s;
+}
+
+.botao:hover{
+    background-color: #f0dd31;
+    transform: scale(1.05);
+
+}
+
+.centro{
+    text-align: center;
+    margin-top: 25px;
+}
+
+/*Galeria*/
+
+.galeria{
+
+    max-width:1200px;
+    padding:70px 10px;
+}
+
+.titulo-galeria{
+
+    text-align:center;
+    margin-bottom:1px;
+}
+
+.titulo-galeria h1{
+
+    font-family:"Caveat", cursive;
+    font-size:90px;
+    color: #f0dd31;
+}
+
+.titulo-galeria p{
+
+    font-size:22px;
+    color:#9593a1;
+    margin-top:10px;
+}
+
+.pesquisa{
+
+    display:flex;
+    justify-content:center;
+    margin-bottom:100px;
+}
+
+.pesquisa input{
+
+    width:400px;
+    max-width:90%;
+    padding:15px 20px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    font-size:17px;
+    outline:none;
+}
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
+}
+
+.card{
+
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.card img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+
+}
+
+.info{
+
+    padding:20px;
+}
+
+.info h3{
+
+    font-family:"Caveat", cursive;
+    font-size:34px;
+    color:#50352f;
+}
+
+.info span{
+
+    display:inline-block;
+    margin-top:8px;
+    padding:5px 14px;
+    background:#ffd6a5;
+    color:#8d5b3d;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+}
